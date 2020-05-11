@@ -9,7 +9,8 @@
 * https://probability.gitbooks.io/staging/
 
 # LINEAR ALGEBRA
-
+![](https://ocw.mit.edu/resources/res-18-005-highlights-of-calculus-spring-2010/res-18-005s10.jpg)
+* Highlights of Calculus - Gilbert Strang
 
 
 # CALCULUS
