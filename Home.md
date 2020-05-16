@@ -1,5 +1,7 @@
 # FDS/BERKELEY
 ## Ani Adhikari
+![](https://prod-discovery.edx-cdn.org/media/course/image/05961895-c51e-4234-a6d8-ff7c71244dfc-3067906e836d.small.jpg)
+* https://prod-discovery.edx-cdn.org/media/course/image/05961895-c51e-4234-a6d8-ff7c71244dfc-3067906e836d.small.jpg
 * http://data8.org/
 * DATA8.1X
 * DATA8.2X
@@ -59,6 +61,9 @@
 
 # PYTHON RESOURCES
 
+* ML 
+
+https://scikit-learn.org/stable/index.html
 
 
 
